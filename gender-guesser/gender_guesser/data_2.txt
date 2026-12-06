@@ -1,0 +1,5 @@
+Bibliométrie - Productions scientifiques liées à l'ANR
+
+Nombre de citation, Auteurs, Pays d'affiliation
+
+auteurs, pays_d_affiliation, nombre_de_citation
