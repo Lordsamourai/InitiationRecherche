@@ -1,6 +1,8 @@
 
 const fs = require('fs');
 const path = require('path');
+const readline = require('readline/promises');
+const { stdin, stdout } = require('process');
 
 // Fichier source
 const inputFile = path.join(__dirname, 'data.json');

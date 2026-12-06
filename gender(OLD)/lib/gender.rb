@@ -6,7 +6,7 @@ class Gender
   def initialize(options)
 
     countries = Set.new([:us, :uk])
-    threshold = options[:threshold] || 0.99
+    threshold = options[:threshold] || 0.8
 
     names_counts = get_names_counts(threshold, countries)
 
