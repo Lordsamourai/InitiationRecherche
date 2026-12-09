@@ -1,4 +1,5 @@
 import json
+import os
 
 def nettoyer_valeur(cle, valeur):
     if valeur is None:
@@ -84,6 +85,15 @@ sortie = {
     "nombre_resultats": len(resultats),
     "resultats": resultats
 }
+
+dossier_sortie = "./res"
+
+os.makedirs(dossier_sortie, exist_ok=True)
+
+fichier_sortie = os.path.join(
+    dossier_sortie,
+    f"{nom_fichier}_resultat.json"
+)
 
 with open(fichier_sortie, "w", encoding="utf-8") as f:
     json.dump(sortie, f, ensure_ascii=False, indent=4)

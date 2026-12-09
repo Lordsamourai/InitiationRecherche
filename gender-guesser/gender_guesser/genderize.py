@@ -1,4 +1,5 @@
 import json
+import os
 import gender_guesser.detector as gender
 
 # Création du détecteur
@@ -8,13 +9,11 @@ nom_fichier = input(
     "Fichier JSON à genderiser (sans .json et sans _resultat) : "
 )
 
-nom_data = f"{nom_fichier}_resultat.json"
-
 nom_pourPrenom = input(
     "Le terme pour designer les prénoms dans le fichier JSON : "
 )
 
-nom_data = f"{nom_fichier}_resultat.json"
+nom_data = f"./res/{nom_fichier}_resultat.json"
 
 # Lecture du fichier
 with open(nom_data, "r", encoding="utf-8") as f:
@@ -74,9 +73,17 @@ sortie = {
     "resultats": resultats_genres
 }
 
-nom_sortie = f"{nom_fichier}_genres.json"
+dossier_sortie = "./res"
+os.makedirs(dossier_sortie, exist_ok=True)
 
-with open(nom_sortie, "w", encoding="utf-8") as f:
+# Fichier de sortie
+fichier_sortie = os.path.join(
+    dossier_sortie,
+    f"{nom_fichier}_genres.json"
+)
+
+
+with open(fichier_sortie, "w", encoding="utf-8") as f:
     json.dump(sortie, f, ensure_ascii=False, indent=4)
 
 print("Analyse terminée.")

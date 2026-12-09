@@ -4,3 +4,5 @@ L’enjeu est de leur permettre de répondre de manière compétitive aux défis
 et de faire émerger les futurs champions de nos filières d’excellence.
 
 RST = Responsable Scientifique et Technique 
+
+rst, total_conventionne, annee_de_contractualisation
