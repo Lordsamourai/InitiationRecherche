@@ -1,11 +1,11 @@
 {
-    "nombre_resultats": 2360,
+    "nombre_resultats": 2337,
     "statistiques": {
         "female": 633,
         "mostly_female": 16,
         "male": 1364,
         "mostly_male": 60,
-        "unknown": 269,
+        "unknown": 246,
         "andy": 18
     },
     "resultats": [
@@ -764,21 +764,6 @@
             "total_conventionne": "9000000.0",
             "annee_de_contractualisation": "2025",
             "genre": "male"
-        },
-        {
-            "total_conventionne": "14999819.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
-        },
-        {
-            "total_conventionne": "16000000.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
-        },
-        {
-            "total_conventionne": "22000000.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
         },
         {
             "rst": "alexandre",
@@ -4243,11 +4228,6 @@
             "genre": "male"
         },
         {
-            "total_conventionne": "9014434.0",
-            "annee_de_contractualisation": "2016",
-            "genre": "unknown"
-        },
-        {
             "rst": "philippe",
             "total_conventionne": "10510011.0",
             "annee_de_contractualisation": "2016",
@@ -4320,35 +4300,10 @@
             "genre": "female"
         },
         {
-            "total_conventionne": "5980089.36",
-            "annee_de_contractualisation": "2014",
-            "genre": "unknown"
-        },
-        {
-            "total_conventionne": "2642739.26",
-            "annee_de_contractualisation": "2013",
-            "genre": "unknown"
-        },
-        {
             "rst": "pierre",
             "total_conventionne": "1960237.68",
             "annee_de_contractualisation": "2014",
             "genre": "male"
-        },
-        {
-            "total_conventionne": "2322316.16",
-            "annee_de_contractualisation": "2013",
-            "genre": "unknown"
-        },
-        {
-            "total_conventionne": "3855518.4",
-            "annee_de_contractualisation": "2014",
-            "genre": "unknown"
-        },
-        {
-            "total_conventionne": "4525234.8",
-            "annee_de_contractualisation": "2014",
-            "genre": "unknown"
         },
         {
             "rst": "pascal",
@@ -5197,25 +5152,10 @@
             "genre": "male"
         },
         {
-            "total_conventionne": "45000000.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
-        },
-        {
             "rst": "sophie",
             "total_conventionne": "13500000.0",
             "annee_de_contractualisation": "2026",
             "genre": "female"
-        },
-        {
-            "total_conventionne": "17000000.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
-        },
-        {
-            "total_conventionne": "17000000.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
         },
         {
             "rst": "stephen",
@@ -5306,16 +5246,6 @@
             "total_conventionne": "14066000.0",
             "annee_de_contractualisation": "2026",
             "genre": "male"
-        },
-        {
-            "total_conventionne": "14020000.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
-        },
-        {
-            "total_conventionne": "2685000.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
         },
         {
             "rst": "sébastien",
@@ -5626,11 +5556,6 @@
         {
             "rst": "jean-christian",
             "total_conventionne": "11000000.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
-        },
-        {
-            "total_conventionne": "0.0",
             "annee_de_contractualisation": "2026",
             "genre": "unknown"
         },
@@ -9541,11 +9466,6 @@
             "genre": "male"
         },
         {
-            "total_conventionne": "3451155.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
-        },
-        {
             "rst": "thibaut",
             "total_conventionne": "3600000.0",
             "annee_de_contractualisation": "2025",
@@ -9984,26 +9904,6 @@
             "genre": "female"
         },
         {
-            "total_conventionne": "18500000.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
-        },
-        {
-            "total_conventionne": "17999584.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
-        },
-        {
-            "total_conventionne": "45000000.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
-        },
-        {
-            "total_conventionne": "9000000.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
-        },
-        {
             "rst": "marlene",
             "total_conventionne": "475000.0",
             "annee_de_contractualisation": "2026",
@@ -10362,11 +10262,6 @@
             "total_conventionne": "1499949.0",
             "annee_de_contractualisation": "2023",
             "genre": "male"
-        },
-        {
-            "total_conventionne": "0.0",
-            "annee_de_contractualisation": "2026",
-            "genre": "unknown"
         },
         {
             "rst": "gabriel",
@@ -14071,20 +13966,10 @@
             "genre": "male"
         },
         {
-            "total_conventionne": "2847711.0",
-            "annee_de_contractualisation": "2014",
-            "genre": "unknown"
-        },
-        {
             "rst": "nicolas",
             "total_conventionne": "3138572.48",
             "annee_de_contractualisation": "2013",
             "genre": "male"
-        },
-        {
-            "total_conventionne": "3095696.0",
-            "annee_de_contractualisation": "2014",
-            "genre": "unknown"
         },
         {
             "rst": "christophe",

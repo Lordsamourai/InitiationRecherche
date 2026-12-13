@@ -2,7 +2,7 @@ import json
 
 nom_fichier = input("Fichier à analyser (sans .json et sans _genres) : ")
 
-fichier = f"{nom_fichier}_genres.json"
+fichier = f"./res/{nom_fichier}_genres.json"
 
 nom_montant = input(
     "Le terme pour designer le montant dans le fichier JSON : "

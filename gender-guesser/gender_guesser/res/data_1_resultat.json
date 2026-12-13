@@ -1,5 +1,6 @@
 {
-    "nombre_resultats": 2360,
+    "nombre_resultats": 2337,
+    "nombre_supprimes": 23,
     "resultats": [
         {
             "rst": "célia",
@@ -630,18 +631,6 @@
             "rst": "yassine",
             "total_conventionne": "9000000.0",
             "annee_de_contractualisation": "2025"
-        },
-        {
-            "total_conventionne": "14999819.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
-            "total_conventionne": "16000000.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
-            "total_conventionne": "22000000.0",
-            "annee_de_contractualisation": "2026"
         },
         {
             "rst": "alexandre",
@@ -3529,10 +3518,6 @@
             "annee_de_contractualisation": "2016"
         },
         {
-            "total_conventionne": "9014434.0",
-            "annee_de_contractualisation": "2016"
-        },
-        {
             "rst": "philippe",
             "total_conventionne": "10510011.0",
             "annee_de_contractualisation": "2016"
@@ -3593,28 +3578,8 @@
             "annee_de_contractualisation": "2014"
         },
         {
-            "total_conventionne": "5980089.36",
-            "annee_de_contractualisation": "2014"
-        },
-        {
-            "total_conventionne": "2642739.26",
-            "annee_de_contractualisation": "2013"
-        },
-        {
             "rst": "pierre",
             "total_conventionne": "1960237.68",
-            "annee_de_contractualisation": "2014"
-        },
-        {
-            "total_conventionne": "2322316.16",
-            "annee_de_contractualisation": "2013"
-        },
-        {
-            "total_conventionne": "3855518.4",
-            "annee_de_contractualisation": "2014"
-        },
-        {
-            "total_conventionne": "4525234.8",
             "annee_de_contractualisation": "2014"
         },
         {
@@ -4323,20 +4288,8 @@
             "annee_de_contractualisation": "2025"
         },
         {
-            "total_conventionne": "45000000.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
             "rst": "sophie",
             "total_conventionne": "13500000.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
-            "total_conventionne": "17000000.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
-            "total_conventionne": "17000000.0",
             "annee_de_contractualisation": "2026"
         },
         {
@@ -4412,14 +4365,6 @@
         {
             "rst": "yves",
             "total_conventionne": "14066000.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
-            "total_conventionne": "14020000.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
-            "total_conventionne": "2685000.0",
             "annee_de_contractualisation": "2026"
         },
         {
@@ -4680,10 +4625,6 @@
         {
             "rst": "jean-christian",
             "total_conventionne": "11000000.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
-            "total_conventionne": "0.0",
             "annee_de_contractualisation": "2026"
         },
         {
@@ -7942,10 +7883,6 @@
             "annee_de_contractualisation": "2024"
         },
         {
-            "total_conventionne": "3451155.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
             "rst": "thibaut",
             "total_conventionne": "3600000.0",
             "annee_de_contractualisation": "2025"
@@ -8311,22 +8248,6 @@
             "annee_de_contractualisation": "2026"
         },
         {
-            "total_conventionne": "18500000.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
-            "total_conventionne": "17999584.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
-            "total_conventionne": "45000000.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
-            "total_conventionne": "9000000.0",
-            "annee_de_contractualisation": "2026"
-        },
-        {
             "rst": "marlene",
             "total_conventionne": "475000.0",
             "annee_de_contractualisation": "2026"
@@ -8625,10 +8546,6 @@
             "rst": "xavier",
             "total_conventionne": "1499949.0",
             "annee_de_contractualisation": "2023"
-        },
-        {
-            "total_conventionne": "0.0",
-            "annee_de_contractualisation": "2026"
         },
         {
             "rst": "gabriel",
@@ -11716,17 +11633,9 @@
             "annee_de_contractualisation": "2014"
         },
         {
-            "total_conventionne": "2847711.0",
-            "annee_de_contractualisation": "2014"
-        },
-        {
             "rst": "nicolas",
             "total_conventionne": "3138572.48",
             "annee_de_contractualisation": "2013"
-        },
-        {
-            "total_conventionne": "3095696.0",
-            "annee_de_contractualisation": "2014"
         },
         {
             "rst": "christophe",

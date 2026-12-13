@@ -1,46 +1,65 @@
 import json
-import ast
+import os
 
-# Paramètres
+# Nom du fichier
 nom_fichier = input(
-    "Fichier JSON à filtrer (sans .json et sans _resultat) : "
-)
+    "Fichier à filtrer (sans .json et sans _resultat) : "
+).strip()
 
-fichier_entree = f"{nom_fichier}_resultat.json"
-fichier_sortie = f"{nom_fichier}_resultat.json"
+fichier = f"./res/{nom_fichier}_resultat.json"
 
-champ = input("Nom du champ à filtrer : ").strip()
+# Paramètres du filtrage
+champ = input(
+    "Nom du champ à filtrer : "
+).strip()
+
 valeur_recherchee = input(
-    "Valeur à rechercher dans le champ (ex: france) : "
-).strip().lower()
+    "Valeur à conserver : "
+).strip().casefold()
 
-# Chargement des données
-with open(fichier_entree, "r", encoding="utf-8") as f:
-    data = json.load(f)
+# Vérification du fichier
+if not os.path.isfile(fichier):
+    print(f"Fichier introuvable : {fichier}")
+    exit()
+
+# Chargement
+with open(fichier, "r", encoding="utf-8") as f:
+    donnees = json.load(f)
+
+resultats = donnees["resultats"]
+
+resultats_valides = []
+supprimes = 0
 
 # Filtrage
-resultats_filtres = []
+for entree in resultats:
 
-for element in data["resultats"]:
+    valeur = entree.get(champ)
 
-    valeur = element.get(champ)
+    # Champ absent ou valeur null
+    if valeur is None:
+        supprimes += 1
+        continue
 
-    # Cas où la valeur est une liste stockée sous forme de texte
-    try:
-        liste_valeurs = ast.literal_eval(valeur)
+    # Comparaison sans tenir compte des majuscules
+    if str(valeur).strip().casefold() == valeur_recherchee:
+        resultats_valides.append(entree)
+    else:
+        supprimes += 1
 
-        if (
-            isinstance(liste_valeurs, list)
-            and len(liste_valeurs) == 1
-            and str(liste_valeurs[0]).lower() == valeur_recherchee
-        ):
-            resultats_filtres.append(element)
-
-    except Exception:
-        pass
+# Mise à jour du JSON
+donnees["nombre_resultats"] = len(resultats_valides)
+donnees["nombre_supprimes"] = supprimes
+donnees["resultats"] = resultats_valides
 
 # Sauvegarde
-with open(fichier_sortie, "w", encoding="utf-8") as f:
-    json.dump({"resultats": resultats_filtres}, f, ensure_ascii=False, indent=4)
+with open(fichier, "w", encoding="utf-8") as f:
+    json.dump(donnees, f, ensure_ascii=False, indent=4)
 
-print(f"{len(resultats_filtres)} résultats trouvés.")
+# Résumé
+print("\n=== FILTRAGE TERMINÉ ===")
+print(f"Champ : {champ}")
+print(f"Valeur conservée : {valeur_recherchee}")
+print(f"Résultats conservés : {len(resultats_valides)}")
+print(f"Résultats supprimés : {supprimes}")
+print(f"Fichier modifié : {fichier}")

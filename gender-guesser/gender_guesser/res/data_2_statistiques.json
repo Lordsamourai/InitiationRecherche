@@ -1,0 +1,174 @@
+{
+    "parametre": "annee_de_publication",
+    "nombre_groupes": 21,
+    "resultats": [
+        {
+            "annee_de_publication": "2006",
+            "hommes": 4,
+            "femmes": 1,
+            "total": 5,
+            "pourcentage_hommes": 80.0,
+            "pourcentage_femmes": 20.0
+        },
+        {
+            "annee_de_publication": "2007",
+            "hommes": 18,
+            "femmes": 4,
+            "total": 22,
+            "pourcentage_hommes": 81.82,
+            "pourcentage_femmes": 18.18
+        },
+        {
+            "annee_de_publication": "2008",
+            "hommes": 66,
+            "femmes": 15,
+            "total": 81,
+            "pourcentage_hommes": 81.48,
+            "pourcentage_femmes": 18.52
+        },
+        {
+            "annee_de_publication": "2009",
+            "hommes": 146,
+            "femmes": 34,
+            "total": 180,
+            "pourcentage_hommes": 81.11,
+            "pourcentage_femmes": 18.89
+        },
+        {
+            "annee_de_publication": "2010",
+            "hommes": 197,
+            "femmes": 34,
+            "total": 231,
+            "pourcentage_hommes": 85.28,
+            "pourcentage_femmes": 14.72
+        },
+        {
+            "annee_de_publication": "2011",
+            "hommes": 201,
+            "femmes": 57,
+            "total": 258,
+            "pourcentage_hommes": 77.91,
+            "pourcentage_femmes": 22.09
+        },
+        {
+            "annee_de_publication": "2012",
+            "hommes": 211,
+            "femmes": 39,
+            "total": 250,
+            "pourcentage_hommes": 84.4,
+            "pourcentage_femmes": 15.6
+        },
+        {
+            "annee_de_publication": "2013",
+            "hommes": 246,
+            "femmes": 88,
+            "total": 334,
+            "pourcentage_hommes": 73.65,
+            "pourcentage_femmes": 26.35
+        },
+        {
+            "annee_de_publication": "2014",
+            "hommes": 310,
+            "femmes": 105,
+            "total": 415,
+            "pourcentage_hommes": 74.7,
+            "pourcentage_femmes": 25.3
+        },
+        {
+            "annee_de_publication": "2015",
+            "hommes": 418,
+            "femmes": 136,
+            "total": 554,
+            "pourcentage_hommes": 75.45,
+            "pourcentage_femmes": 24.55
+        },
+        {
+            "annee_de_publication": "2016",
+            "hommes": 461,
+            "femmes": 132,
+            "total": 593,
+            "pourcentage_hommes": 77.74,
+            "pourcentage_femmes": 22.26
+        },
+        {
+            "annee_de_publication": "2017",
+            "hommes": 492,
+            "femmes": 189,
+            "total": 681,
+            "pourcentage_hommes": 72.25,
+            "pourcentage_femmes": 27.75
+        },
+        {
+            "annee_de_publication": "2018",
+            "hommes": 532,
+            "femmes": 216,
+            "total": 748,
+            "pourcentage_hommes": 71.12,
+            "pourcentage_femmes": 28.88
+        },
+        {
+            "annee_de_publication": "2019",
+            "hommes": 582,
+            "femmes": 226,
+            "total": 808,
+            "pourcentage_hommes": 72.03,
+            "pourcentage_femmes": 27.97
+        },
+        {
+            "annee_de_publication": "2020",
+            "hommes": 576,
+            "femmes": 238,
+            "total": 814,
+            "pourcentage_hommes": 70.76,
+            "pourcentage_femmes": 29.24
+        },
+        {
+            "annee_de_publication": "2021",
+            "hommes": 619,
+            "femmes": 258,
+            "total": 877,
+            "pourcentage_hommes": 70.58,
+            "pourcentage_femmes": 29.42
+        },
+        {
+            "annee_de_publication": "2022",
+            "hommes": 596,
+            "femmes": 224,
+            "total": 820,
+            "pourcentage_hommes": 72.68,
+            "pourcentage_femmes": 27.32
+        },
+        {
+            "annee_de_publication": "2023",
+            "hommes": 632,
+            "femmes": 293,
+            "total": 925,
+            "pourcentage_hommes": 68.32,
+            "pourcentage_femmes": 31.68
+        },
+        {
+            "annee_de_publication": "2024",
+            "hommes": 536,
+            "femmes": 214,
+            "total": 750,
+            "pourcentage_hommes": 71.47,
+            "pourcentage_femmes": 28.53
+        },
+        {
+            "annee_de_publication": "2025",
+            "hommes": 392,
+            "femmes": 150,
+            "total": 542,
+            "pourcentage_hommes": 72.32,
+            "pourcentage_femmes": 27.68
+        },
+        {
+            "annee_de_publication": "2026",
+            "hommes": 9,
+            "femmes": 1,
+            "total": 10,
+            "pourcentage_hommes": 90.0,
+            "pourcentage_femmes": 10.0
+        }
+    ]
+}

@@ -1,0 +1,134 @@
+{
+    "parametre": "annee_de_contractualisation",
+    "nombre_groupes": 16,
+    "resultats": [
+        {
+            "annee_de_contractualisation": "2011",
+            "hommes": 37,
+            "femmes": 17,
+            "total": 54,
+            "pourcentage_hommes": 68.52,
+            "pourcentage_femmes": 31.48
+        },
+        {
+            "annee_de_contractualisation": "2012",
+            "hommes": 150,
+            "femmes": 46,
+            "total": 196,
+            "pourcentage_hommes": 76.53,
+            "pourcentage_femmes": 23.47
+        },
+        {
+            "annee_de_contractualisation": "2013",
+            "hommes": 90,
+            "femmes": 16,
+            "total": 106,
+            "pourcentage_hommes": 84.91,
+            "pourcentage_femmes": 15.09
+        },
+        {
+            "annee_de_contractualisation": "2014",
+            "hommes": 11,
+            "femmes": 4,
+            "total": 15,
+            "pourcentage_hommes": 73.33,
+            "pourcentage_femmes": 26.67
+        },
+        {
+            "annee_de_contractualisation": "2015",
+            "hommes": 4,
+            "femmes": 1,
+            "total": 5,
+            "pourcentage_hommes": 80.0,
+            "pourcentage_femmes": 20.0
+        },
+        {
+            "annee_de_contractualisation": "2016",
+            "hommes": 17,
+            "femmes": 7,
+            "total": 24,
+            "pourcentage_hommes": 70.83,
+            "pourcentage_femmes": 29.17
+        },
+        {
+            "annee_de_contractualisation": "2017",
+            "hommes": 39,
+            "femmes": 6,
+            "total": 45,
+            "pourcentage_hommes": 86.67,
+            "pourcentage_femmes": 13.33
+        },
+        {
+            "annee_de_contractualisation": "2018",
+            "hommes": 52,
+            "femmes": 24,
+            "total": 76,
+            "pourcentage_hommes": 68.42,
+            "pourcentage_femmes": 31.58
+        },
+        {
+            "annee_de_contractualisation": "2019",
+            "hommes": 29,
+            "femmes": 14,
+            "total": 43,
+            "pourcentage_hommes": 67.44,
+            "pourcentage_femmes": 32.56
+        },
+        {
+            "annee_de_contractualisation": "2020",
+            "hommes": 41,
+            "femmes": 31,
+            "total": 72,
+            "pourcentage_hommes": 56.94,
+            "pourcentage_femmes": 43.06
+        },
+        {
+            "annee_de_contractualisation": "2021",
+            "hommes": 64,
+            "femmes": 40,
+            "total": 104,
+            "pourcentage_hommes": 61.54,
+            "pourcentage_femmes": 38.46
+        },
+        {
+            "annee_de_contractualisation": "2022",
+            "hommes": 90,
+            "femmes": 46,
+            "total": 136,
+            "pourcentage_hommes": 66.18,
+            "pourcentage_femmes": 33.82
+        },
+        {
+            "annee_de_contractualisation": "2023",
+            "hommes": 251,
+            "femmes": 124,
+            "total": 375,
+            "pourcentage_hommes": 66.93,
+            "pourcentage_femmes": 33.07
+        },
+        {
+            "annee_de_contractualisation": "2024",
+            "hommes": 214,
+            "femmes": 116,
+            "total": 330,
+            "pourcentage_hommes": 64.85,
+            "pourcentage_femmes": 35.15
+        },
+        {
+            "annee_de_contractualisation": "2025",
+            "hommes": 152,
+            "femmes": 75,
+            "total": 227,
+            "pourcentage_hommes": 66.96,
+            "pourcentage_femmes": 33.04
+        },
+        {
+            "annee_de_contractualisation": "2026",
+            "hommes": 123,
+            "femmes": 66,
+            "total": 189,
+            "pourcentage_hommes": 65.08,
+            "pourcentage_femmes": 34.92
+        }
+    ]
+}

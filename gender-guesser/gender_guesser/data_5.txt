@@ -1,1 +1,3 @@
 date_publication, auteur_noms
+
+"auteur_noms": ["Clarisse Aunay"]
